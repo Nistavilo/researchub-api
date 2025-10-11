@@ -6,7 +6,7 @@ import { UsersModule } from './users/users.module';
 import { ArticlesModule } from './articles/articles.module';
 
 @Module({
-  imports: [AuthModule, UsersModule, ArticlesModule],
+  imports: [AuthModule, UsersModule, ArticlesModule ,],
   controllers: [AppController],
   providers: [AppService],
 })
